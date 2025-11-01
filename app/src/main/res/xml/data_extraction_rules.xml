@@ -6,7 +6,7 @@
 <data-extraction-rules>
     <cloud-backup>
         <!-- TODO: Use <include> d <exclude> to control what is backed up.
-        <include .../>
+        <incde .../>
         <exclu .../>
         -->
     </cloud-backup>
